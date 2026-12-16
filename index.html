@@ -206,12 +206,13 @@ html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0a0509;font
   </div>
 </div>
 
-<script src="14-lines_v32.js"></script>
+<script src="14-lines_v33.js"></script>
 <script src="9-clips_v32_1.js"></script>
 <script src="10-clips_v32_2.js"></script>
 <script src="11-clips_v32_3.js"></script>
 <script src="12-clips_v32_4.js"></script>
-<script src="13-clips_v32_5.js"></script>
+<script src="13-clips_v32_5.js">
+<script src="15-clips_v33.js"></script>
 <script>/**
  * @license
  * Copyright 2010-2023 Three.js Authors
@@ -2059,9 +2060,9 @@ html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0a0509;font
       });
     }, function (step) { return step + 1 < pathI; });
   }
-  function popcornFlow() { shopBeat('pop', khaled, null, 3.0, 'فشار', 'نجيب', 'بعدين', hagar, 'ماشي، بس من غير ما تنسى الفشار', 'pop'); }
+  function popcornFlow() { shopBeat('pop', khaled, null, 3.0, 'فشار', 'نجيب', 'بعدين', hagar, 'يلا بينا، فشار وحاجة ساقعة', 'pop'); }
   function doorFlow() {
-    trySuggest('door', hagar, 'ندخل ولا ناخد حاجة قبل ما ندخل؟', 3.4, 'قبل الدخول', [
+    trySuggest('door', hagar, 'إحنا جبنا كل حاجة، يلا ندخل', 3.4, 'قبل الدخول', [
       { text: 'ندخل', fn: function () { closePanel(); say(khaled, 'ندخل، الفيلم هيبدأ', 2.8); toast('روح باب السينما', 3); } },
       { text: 'نجيب حاجة الأول', fn: function () { closePanel(); say(hagar, 'نجيب حاجة ساقعة الأول', 2.8); toast('الكشك اللي جانب السينما', 3); } }
     ]);
@@ -2220,7 +2221,7 @@ html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0a0509;font
         { text: 'يلا ناكل بقى قبل ما يبرد', next: 'a2b' }
       ] },
       a2a: { line: 'خلاص، أنا هسكت وأبتسم بس 😊', end: true },
-      a2b: { line: 'ماشي، بس من غير ما تنسى الفشار', end: true },
+      a2b: { line: 'يلا بينا، فشار وحاجة ساقعة', end: true },
       a3: { line: 'أنا موافقة، بس إنت اللي هتشيل الصينية 😄', choices: [
         { text: 'ماشي، أنا الشيّال الرسمي', next: 'a3a' },
         { text: 'ولا أنا هشيلها وإنتي تفتحي الباب', next: 'a3b' }
